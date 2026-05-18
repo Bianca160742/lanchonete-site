@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lanchonete</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍔 Lanchonete</h1>
+
+    <div class="cardapio">
+
+        <div class="item">
+            <h2>Hambúrguer</h2>
+            <p>R$ 15</p>
+            <button onclick="adicionarCarrinho('Hambúrguer', 15)">
+                Adicionar
+            </button>
+        </div>
+
+        <div class="item">
+            <h2>Batata</h2>
+            <p>R$ 10</p>
+            <button onclick="adicionarCarrinho('Batata', 10)">
+                Adicionar
+            </button>
+        </div>
+
+        <div class="item">
+            <h2>Refrigerante</h2>
+            <p>R$ 8</p>
+            <button onclick="adicionarCarrinho('Refrigerante', 8)">
+                Adicionar
+            </button>
+        </div>
+
+    </div>
+
+    <div class="carrinho">
+        <h2>🛒 Carrinho</h2>
+
+        <ul id="listaCarrinho"></ul>
+
+        <h3>Total: R$ <span id="total">0</span></h3>
+
+        <button onclick="finalizarPedido()">
+            Finalizar Pedido
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
